@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Desktop pet plugins",
+    "zh": "桌宠插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-desktop-mascot",
+      "title": {
+        "en": "Desktop pet",
+        "zh": "桌宠小助手"
+      },
+      "description": {
+        "en": "A draggable, always-on-top pixel mascot that announces every finished turn with its own synthesized voice, the turn's estimated cost and its token count. Right-click to switch mascot, mute, hide or reset position; lively mode adds one short suggestion per turn. Windows only: the pet window is a separate PowerShell/WinForms process.",
+        "zh": "一个可以拖动、始终置顶的像素小人。每次任务完成后用自己的声音提醒你，并报出这一轮的预估花费和 token 用量。右键可以切换形象、静音、隐藏或重置位置；灵动模式会在每轮结束后给一条简短建议。仅支持 Windows（桌宠窗口是独立的 PowerShell/WinForms 进程）。"
+      },
+      "icon": "icons/pet.png",
+      "author": "主角大大",
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "cordis",
+          "desktop-pet",
+          "mascot",
+          "pixel-art",
+          "windows"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796462890,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.1 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
