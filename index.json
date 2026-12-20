@@ -32,9 +32,10 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1796462890,
+          "publishTimestamp": 1797769493,
           "source": {
-            "type": "npm"
+            "type": "npm",
+            "registry": "https://kakjgj2.github.io/dsh-pet-index/npm/"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.1 <0.3.0"
